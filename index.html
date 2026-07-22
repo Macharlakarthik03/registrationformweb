@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Macharla Karthik — Aspiring Full Stack Web Developer & AI/ML Enthusiast</title>
+<meta name="description" content="Portfolio of Macharla Karthik — B.Tech CSE (AIML) student, aspiring full stack web developer, and AI/ML enthusiast. Projects, internships, and skills in software engineering.">
+<meta name="theme-color" content="#0a0e1a">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <span class="loader-bracket">&lt;</span>
+    <span class="loader-text">Karthik<span class="loader-cursor">_</span></span>
+    <span class="loader-bracket">/&gt;</span>
+  </div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+
+<canvas id="particles"></canvas>
+
+
+<header class="navbar" id="navbar">
+  <nav class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-bracket">&lt;</span>MK<span class="nav-logo-bracket">/&gt;</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active" data-section="home"><span class="nav-num">01</span>Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about"><span class="nav-num">02</span>About</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills"><span class="nav-num">03</span>Skills</a></li>
+      <li><a href="#education" class="nav-link" data-section="education"><span class="nav-num">04</span>Education</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects"><span class="nav-num">05</span>Projects</a></li>
+      <li><a href="#internships" class="nav-link" data-section="internships"><span class="nav-num">06</span>Internships</a></li>
+      <li><a href="#hackathon" class="nav-link" data-section="hackathon"><span class="nav-num">07</span>Hackathon</a></li>
+      <li><a href="#certifications" class="nav-link" data-section="certifications"><span class="nav-num">08</span>Certs</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact"><span class="nav-num">09</span>Contact</a></li>
+    </ul>
+    <a href="#" class="btn btn-nav-resume" download>Resume <i class="fa-solid fa-arrow-down-long"></i></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main>
+
+  
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-text" data-reveal>
+        <h1 class="hero-title">
+          Macharla <span class="text-gradient">Karthik</span>
+        </h1>
+        <div class="hero-typing">
+          <span id="typedText"></span><span class="typing-cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          B.Tech CSE (AIML) student at SNIST, Hyderabad — building with Java, Python and
+          machine learning, and shipping clean, responsive web apps while sharpening
+          Data Structures & Algorithms one problem at a time.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#" class="btn btn-secondary" download><i class="fa-solid fa-download"></i> Download Resume</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://linkedin.com/in/karthikmacharla" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="CodeChef"><i class="fa-solid fa-utensils"></i></a>
+          <a href="mailto:24311A66A8@aiml.sreenidhi.edu.in" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+  </section>
+
+ 
+  <section class="section" id="about">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>About Me</h2>
+      <div class="about-grid">
+        <p class="about-text" data-reveal>
+          Passionate and dedicated Computer Science (AIML) student with a strong foundation in
+          Artificial Intelligence, Machine Learning, Java, Python, Web Development, and Data
+          Structures &amp; Algorithms. I enjoy building responsive web applications, solving coding
+          problems, and continuously learning modern technologies to become a skilled software
+          engineer — currently maintaining a CGPA of <b>8.59</b> at Sreenidhi Institute of Science
+          &amp; Technology, Hyderabad.
+        </p>
+        <div class="about-stats" data-reveal>
+          <div class="stat-card">
+            <span class="stat-num" data-count="8.59" data-decimal="true">0</span>
+            <span class="stat-label">CGPA</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-count="4">0</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-count="2">0</span>
+            <span class="stat-label">Internships</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-count="3">0</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="section" id="skills">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>Skills &amp; Tools</h2>
+
+      <div class="skills-grid">
+        <div class="skill-block" data-reveal>
+          <h3><i class="fa-solid fa-terminal"></i> Programming</h3>
+          <div class="skill-bar"><div class="skill-bar-head"><span>Java</span></div><div class="skill-track"><div class="skill-fill" data-width="90"></div></div></div>
+          <div class="skill-bar"><div class="skill-bar-head"><span>Python</span></div><div class="skill-track"><div class="skill-fill" data-width="80"></div></div></div>
+          <div class="skill-bar"><div class="skill-bar-head"><span>JavaScript</span></div><div class="skill-track"><div class="skill-fill" data-width="75"></div></div></div>
+        </div>
+
+        <div class="skill-block" data-reveal>
+          <h3><i class="fa-solid fa-globe"></i> Web Technologies</h3>
+          <div class="skill-bar"><div class="skill-bar-head"><span>HTML5</span></div><div class="skill-track"><div class="skill-fill" data-width="92"></div></div></div>
+          <div class="skill-bar"><div class="skill-bar-head"><span>CSS3</span></div><div class="skill-track"><div class="skill-fill" data-width="88"></div></div></div>
+          <div class="skill-bar"><div class="skill-bar-head"><span>JavaScript</span></div><div class="skill-track"><div class="skill-fill" data-width="78"></div></div></div>
+        </div>
+
+        <div class="skill-block" data-reveal>
+          <h3><i class="fa-solid fa-database"></i> Database</h3>
+          <div class="skill-bar"><div class="skill-bar-head"><span>MySQL</span></div><div class="skill-track"><div class="skill-fill" data-width="75"></div></div></div>
+        </div>
+
+        <div class="skill-block" data-reveal>
+          <h3><i class="fa-solid fa-brain"></i> Core Subjects</h3>
+          <div class="chip-row">
+            <span class="chip">Data Structures &amp; Algorithms</span>
+            <span class="chip">Object-Oriented Programming</span>
+            <span class="chip">Artificial Intelligence</span>
+            <span class="chip">Machine Learning</span>
+          </div>
+        </div>
+
+        <div class="skill-block" data-reveal>
+          <h3><i class="fa-solid fa-wrench"></i> Tools</h3>
+          <div class="chip-row">
+            <span class="chip"><i class="fa-brands fa-git-alt"></i> Git</span>
+            <span class="chip"><i class="fa-brands fa-github"></i> GitHub</span>
+            <span class="chip"><i class="fa-solid fa-code"></i> VS Code</span>
+          </div>
+        </div>
+
+        <div class="skill-block" data-reveal>
+          <h3><i class="fa-solid fa-people-group"></i> Soft Skills</h3>
+          <div class="chip-row">
+            <span class="chip">Problem Solving</span>
+            <span class="chip">Team Collaboration</span>
+            <span class="chip">Communication</span>
+            <span class="chip">Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="education">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>Education</h2>
+
+      <div class="timeline">
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2024 — Present</span>
+            <h3>B.Tech in Artificial Intelligence &amp; Machine Learning (AIML)</h3>
+            <p class="timeline-org">Sreenidhi Institute of Science and Technology (SNIST), Hyderabad</p>
+            <span class="timeline-badge">CGPA: 8.59</span>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2022 — 2024</span>
+            <h3>Intermediate (MPC)</h3>
+            <p class="timeline-org">Narayana Junior College, Bongulur, Hyderabad</p>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2017 — 2022</span>
+            <h3>Secondary School (Class VI – X)</h3>
+            <p class="timeline-org">Mahatma Jyotiba Phule Telangana Backward Classes Welfare Residential Educational Institutions Society (MJPTBCWREIS), Station Ghanpur, Telangana</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>Projects</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card" data-reveal>
+          <div class="project-media">
+            <img src="https://placehold.co/640x400/141a2e/6366f1?text=To-Do+List&font=raleway" alt="To-Do List app screenshot placeholder" loading="lazy">
+            <div class="project-overlay">
+              <a href="#" class="icon-btn" aria-label="View code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="icon-btn" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>To-Do List</h3>
+            <p>A responsive task management app to add, edit, delete, search, and mark tasks complete. Data persists with Local Storage.</p>
+            <div class="chip-row">
+              <span class="chip chip-sm">HTML</span><span class="chip chip-sm">CSS</span><span class="chip chip-sm">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-media">
+            <img src="https://placehold.co/640x400/141a2e/a855f7?text=Quiz+App&font=raleway" alt="Quiz test application screenshot placeholder" loading="lazy">
+            <div class="project-overlay">
+              <a href="#" class="icon-btn" aria-label="View code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="icon-btn" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Quiz Test Application</h3>
+            <p>An interactive quiz app with multiple-choice questions, a countdown timer, live score calculation, instant feedback, and a final results page.</p>
+            <div class="chip-row">
+              <span class="chip chip-sm">HTML</span><span class="chip chip-sm">CSS</span><span class="chip chip-sm">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-media">
+            <img src="https://placehold.co/640x400/141a2e/3b82f6?text=Event+Registration&font=raleway" alt="College event registration form screenshot placeholder" loading="lazy">
+            <div class="project-overlay">
+              <a href="#" class="icon-btn" aria-label="View code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="icon-btn" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>College Event Registration Form</h3>
+            <p>A responsive event registration website with real-time form validation, a confirmation message, and a clean, distraction-free interface.</p>
+            <div class="chip-row">
+              <span class="chip chip-sm">HTML</span><span class="chip chip-sm">CSS</span><span class="chip chip-sm">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-media">
+            <img src="https://placehold.co/640x400/141a2e/22d3ee?text=ReviveX+AI&font=raleway" alt="ReviveX AI Salesforce project screenshot placeholder" loading="lazy">
+            <div class="project-overlay">
+              <a href="#" class="icon-btn" aria-label="View code"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="icon-btn" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>ReviveX AI — Salesforce Project</h3>
+            <p>An AI-powered customer engagement system that detects inactive customers and automatically sends personalized discount emails via Salesforce automation.</p>
+            <div class="chip-row">
+              <span class="chip chip-sm">Salesforce</span><span class="chip chip-sm">Flow Builder</span><span class="chip chip-sm">AI Agent</span><span class="chip chip-sm">Automation</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+              <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="section" id="internships">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>Internships</h2>
+
+      <div class="timeline">
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">Virtual Internship</span>
+            <h3>AI-ML Virtual Internship</h3>
+            <p class="timeline-org">AICTE + EduSkills + Google for Developers</p>
+            <ul class="timeline-list">
+              <li>Learned AI &amp; Machine Learning fundamentals</li>
+              <li>Worked on practical AI/ML assignments</li>
+              <li>Explored cloud-based AI tools</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">Virtual Internship</span>
+            <h3>Java Full Stack Virtual Internship</h3>
+            <p class="timeline-org">EduSkills</p>
+            <div class="chip-row">
+              <span class="chip chip-sm">Core Java</span>
+              <span class="chip chip-sm">JDBC</span>
+              <span class="chip chip-sm">HTML</span>
+              <span class="chip chip-sm">CSS</span>
+              <span class="chip chip-sm">JavaScript</span>
+              <span class="chip chip-sm">Database Connectivity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="hackathon">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>Hackathon</h2>
+
+      <div class="hackathon-card" data-reveal>
+        <div class="hackathon-icon"><i class="fa-solid fa-trophy"></i></div>
+        <div>
+          <span class="timeline-date">24-Hour Innovation Hackathon</span>
+          <h3>Salesforce AgentIQ 24-Hour Innovation Hackathon</h3>
+          <p>Developed <b>ReviveX AI</b>, an AI-powered customer engagement solution that identifies
+            inactive customers and automatically sends personalized emails through Salesforce
+            automation — built end-to-end within a 24-hour sprint.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="section" id="certifications">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>Certifications</h2>
+
+      <div class="cert-grid">
+        <div class="cert-card" data-reveal>
+          <i class="fa-solid fa-certificate"></i>
+          <h3>AI-ML Virtual Internship</h3>
+          <p>AICTE + EduSkills + Google for Developers</p>
+        </div>
+        <div class="cert-card" data-reveal>
+          <i class="fa-solid fa-certificate"></i>
+          <h3>Java Full Stack Virtual Internship</h3>
+          <p>EduSkills</p>
+        </div>
+        <div class="cert-card" data-reveal>
+          <i class="fa-solid fa-certificate"></i>
+          <h3>Salesforce AgentIQ Hackathon</h3>
+          <p>Salesforce</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="section section-resume" id="resume">
+    <div class="section-inner resume-inner" data-reveal>
+      <h2 class="section-title">Get the Full Picture</h2>
+      <p class="resume-desc">Download a complete copy of my resume for a detailed look at my education, projects, and experience.</p>
+      <a href="#" class="btn btn-primary btn-lg" download><i class="fa-solid fa-file-arrow-down"></i> Download Resume</a>
+    </div>
+  </section>
+
+  
+  <section class="section" id="contact">
+    <div class="section-inner">
+      <h2 class="section-title" data-reveal>Let's Connect</h2>
+
+      <div class="contact-grid">
+        <div class="contact-info" data-reveal>
+          <p class="contact-lead">Open to Software Engineering &amp; Full Stack Web Developer internships — reach out and let's build something.</p>
+          <a class="contact-line" href="mailto:24311A66A8@aiml.sreenidhi.edu.in">
+            <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span> 24311A66A8@aiml.sreenidhi.edu.in
+          </a>
+          <a class="contact-line" href="tel:+918317501321">
+            <span class="contact-icon"><i class="fa-solid fa-phone"></i></span> +91 8317501321
+          </a>
+          <a class="contact-line" href="https://linkedin.com/in/karthikmacharla" target="_blank" rel="noopener">
+            <span class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></span> linkedin.com/in/karthikmacharla
+          </a>
+          <a class="contact-line" href="#" target="_blank" rel="noopener">
+            <span class="contact-icon"><i class="fa-brands fa-github"></i></span> GitHub Profile
+          </a>
+          <a class="contact-line" href="#" target="_blank" rel="noopener">
+            <span class="contact-icon"><i class="fa-solid fa-code"></i></span> LeetCode Profile
+          </a>
+          <a class="contact-line" href="#" target="_blank" rel="noopener">
+            <span class="contact-icon"><i class="fa-solid fa-utensils"></i></span> CodeChef Profile
+          </a>
+        </div>
+
+        <form class="contact-form" id="contactForm" data-reveal novalidate>
+          <div class="form-row">
+            <label for="cf-name">Name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Your name" autocomplete="name">
+            <span class="form-error" data-error-for="cf-name"></span>
+          </div>
+          <div class="form-row">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" name="email" placeholder="you@example.com" autocomplete="email">
+            <span class="form-error" data-error-for="cf-email"></span>
+          </div>
+          <div class="form-row">
+            <label for="cf-subject">Subject</label>
+            <input type="text" id="cf-subject" name="subject" placeholder="What's this about?">
+            <span class="form-error" data-error-for="cf-subject"></span>
+          </div>
+          <div class="form-row">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" placeholder="Write your message..."></textarea>
+            <span class="form-error" data-error-for="cf-message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <span class="btn-label">Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p class="form-success" id="formSuccess"><i class="fa-solid fa-circle-check"></i> Message sent — I'll get back to you soon!</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-bracket">&lt;</span>MK<span class="nav-logo-bracket">/&gt;</span>
+    </a>
+    <p class="footer-tagline">Building with Java, Python &amp; a bit of machine learning.</p>
+    <div class="footer-socials">
+      <a href="https://linkedin.com/in/karthikmacharla" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+      <a href="#" target="_blank" rel="noopener" aria-label="CodeChef"><i class="fa-solid fa-utensils"></i></a>
+      <a href="mailto:24311A66A8@aiml.sreenidhi.edu.in" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p class="footer-copy">&copy; <span id="year"></span> Macharla Karthik. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>
